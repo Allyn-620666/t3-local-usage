@@ -1,0 +1,32 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Never commit local usage caches, personal configs, or exported personal reports
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.bak
+*.tmp
+*dashboard*.html
+*report*.html
+*backup_meta.json
+config.json
+state.json
+*.log
+.env
+.DS_Store
+
+# Local notes, exports and application packages
+UPSTREAM_PR_GUIDE.md
+*.jsonl
+*.asar*
+*.sqlite*
+*.db*
+*.html
+*.zip
+.env.*
+.venv/
+.t3-agy-local-usage/
